@@ -1,0 +1,8 @@
+{
+  "appId": "com.yce.app",
+  "appName": "YCE",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

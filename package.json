@@ -1,0 +1,16 @@
+{
+  "name": "yce",
+  "version": "3.0.0",
+  "private": true,
+  "description": "YCE — a personal organizer PWA that tells you what to do now, without guilt.",
+  "scripts": {
+    "web": "node scripts/copiar-web.js",
+    "android:sync": "npm run web && cap sync android",
+    "android:apk": "powershell -ExecutionPolicy Bypass -File scripts/compilar-apk.ps1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
+}
